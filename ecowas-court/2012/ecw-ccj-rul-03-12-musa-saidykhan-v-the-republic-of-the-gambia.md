@@ -1,0 +1,83 @@
+---
+court: "Community Court of Justice, ECOWAS"
+date: 2012-02-07
+number: "ECW/CCJ/RUL/03/12"
+url: "https://courtecowas.org/wp-content/uploads/2024/09/CCJE-LAW-REPORT-2012-ENGLISH-1.pdf"
+source: "Community Court of Justice, ECOWAS Law Reports (2012 CCJELR), courtecowas.org"
+title: "Musa Saidykhan v. The Republic of The Gambia"
+---
+
+# Musa Saidykhan v. The Republic of The Gambia
+
+ECW/CCJ/RUL/03/12 (Community Court of Justice, ECOWAS, 2012-02-07)
+
+IN THE COMMUNITY COURT OF JUSTICE OF THE ECONOMIC COMMUNITY OF WEST AFRICAN STATES
+(ECOWAS)
+HOLDEN AT ABUJA, FCT NIGERIA.
+ON TUESDAY 7TH FEBRUARY, 2012
+SUIT NO: ECW/CCJ/APP/11/07 RULING NO: ECW/CCJ/APP/RUL/03/12
+
+BETWEEN MUSA SAIDYKHAN V. THE REPUBLIC OF THE GAMBIA
+
+- PLAINTIFF - DEFENDANT
+
+COMPOSITION OF THE COURT 1. HON. JUSTICE HANSINE N. DONLI - PRESIDING 2. HON. JUSTICE AWA NANA DABOYA - MEMBER 3. HON. JUSTICE ANTHONYA. BENIN - MEMBER
+
+ASSISTED BY MR TONY ANENE-MAIDOH - CHIEF REGISTRAR
+
+REPRESENTATION TO THE PARTIES
+
+1. MRS. FUNMI FALANA - FOR THE PLAINTIFF/RESPONDENT
+
+2. MR D. O. KULO & P. H. JAMMEH
+
+- FOR THE DEFENDANT/APPLICANT.
+
+-Revision of judgment -Time limit for filing application for revision.
+SUMMARY OF FACTS The Defendant/Applicant, being dissatisfied with the award of damages in the judgment of the Court dated 16th December, 2010, brought the instant application for its revision pursuant to Article 93, 92 and 94 of the Rules, on the grounds that there was a miscarriage of justice when the Court failed to properly appraise the evidence on record, as the award of US$200,000 is outrageous. The Plaintiff/ Respondent however opposed the application on the grounds that the Defendant/ Applicant ought to have filed his application for revision within a period of 3 months after the judgment was delivered as provided in Article 92 of the Rules. He further contended that the Defendant/Applicant did not comply fully with the provisions of Article 32,33 and 93 (1) of the Rules. He further contended that the Defendant/Applicant did not demonstrate that new fact has arisen to justify their application for revision. On the issue of damages, he contended that the Court can exercise its discretion in the award of damages once a violation has been provided LEGAL ISSUES 1. Whether the Court can exercise discretion in the award of damages. 2. Whether there are new facts to justify the application for revision. 3. Whether the application for revision is filed within the time limit
+DECISION OF THE COURT The Court decides that this is not a proper case for revision as no fresh fact has been discovered since the judgment; moreover, the facts relied upon by the Applicant were known at the time of the judgment. The Court therefore rejects the Application and the Defendant to bear the cost of the application in accordance with Article 66 of the Rules.
+
+RULING OF THE COURT
+Facts
+1. The Applicant herein, being dissatisfied with the award of damages in the judgment of this Court dated 16th December 2010, brought the instant application for its revision pursuant to Articles 92, 93 and 94 of the Rules of this Court. The application for revision is based on the ground that there was a miscarriage of justice when the Court failed to properly appraise the evidence on record. The Applicant contends that the award of USD $200,000 (Two Hundred Thousand United States Dollars) to the Plaintiff as compensation is outrageous and cannot be supported having regard to the evidence on record.
+Arguments of Defendant/Applicant
+2. Learned counsel to the Defendant/Applicant contended that from the evidence of the Plaintiff/Respondent himself, he was detained for twentytwo (22) days without trial and that he was tortured while in detention. Counsel submits that there is no evidence of pecuniary loss during this period of detention. Counsel submitted further that the Plaintiff/Respondent did not tell the Court how much he was earning, what he lost as a result of the detention and how much he will continue to lose, if at all, and there is no evidence of permanent injury arising from the alleged torture.
+3. Counsel submitted that the whole essence of the law of damages was captured in Admiralty Commissioners v SS Susquehanna (1926) AC 655 at 661 thus” ... the common law says that damages due either for breach of contract or for tort are damages which so far as money can compensate, will give the injured party reparation for the wrongful act ...” Counsel also relied on the cases of Obasuyi v Business Ventures Ltd (1995) 7 NWLR (pt 406) p. 184 and Singam Investment Company v N H Farage Co. Ltd (2002-2008) GLR vol. 1 p.68 to argue that the essence of awarding damages is to restore the Plaintiff to the position he would have been if there had been no breach.
+4. Learned counsel to the Defendant/Applicant also submitted that the evidence of Plaintiff/Respondent is silent on key issues which the Court would usually consider in making an award for damages. That being the case, counsel contends the Court ought to have awarded general, nominal or conventional damages. Counsel submitted that this is in line with the views expressed by Kemp & Kemp in his book; ‘The quantum of damages’ volume 1, para. 1-003 where the learned author wrote:
+
+“What then is the Court to do? It recognizes that the injured person is entitled to compensation but can find no logical basis upon which to evaluate that compensation. The answer reached by courts is that it awards a sum which is in the nature of a conventional award.”
+5. Learned counsel further submitted that the ratios in the cases of Alsford v British Telecommunications Plc. (1986) AC 37 and Wright v British Airways Board (1983) 2 AC 773 is that nominal damages are awarded for pains and suffering. Counsel concluded that the evidence of Plaintiff/ Respondent established acts of torture at best, which falls under pains and suffering so nominal damages ought to be awarded.
+6. Finally, counsel submitted that the award is excessive having regard to the awards made by this Honourable Court in the cases of Chief Ebrimah Manneh v Republic of The Gambia [2004-2009] CCJLR p.181and Hadijatou Mani Koraou v The Republic of Niger [2004-2009] CCJLR p. 217.
+Arguments of Plaintiff/Respondent
+7. The Plaintiff/Respondent opposed the application. Learned counsel to the Plaintiff/Respondent submitted that by Article 92 of the Rules of this Court, the Defendant/Applicant ought to have filed his application for revision within a period of three months after the judgment was delivered on the 16th day of December, 2010 but only filed the application for revision on the 31st March, 2011. Counsel further submitted that the Defendant/Applicant did not comply fully with the provisions of Article 32, 33 and 93(1) of the Rules of this Court.
+8. Further, counsel contended that the Defendant/Applicant did not demonstrate in any material particular or by any form of substance whatsoever that any new fact has arisen to justify their application for revision of the judgment delivered on the 16th December, 2010.
+9. Learned counsel to the Plaintiff/Respondent also argued that the submissions of counsel to the Defendant/Applicant are misconceived as the principle is that in fundamental human right cases, damages suffered need not be proved. Counsel submitted that the Court can exercise its discretion in the award of damages once a violation has been proved. He referred to the cases of Ahmed Selmouni v State of France (2005) CHR 237 and Miroslav Cenbauer v Republic of Croatia (2005) CHR 429. In both cases, the European Court of Human Rights awarded damages to the Plaintiffs who
+
+established to the satisfaction of the Court that they were subjected to treatments that were in contravention of Article 25 of the European Convention for the Protection of Human Rights and Fundamental Freedoms.
+10. Learned counsel to the Plaintiff/Respondent relied heavily on the judgment of this Honourable Court in the case of Chief Ebrimah Manneh v Republic of The Gambia (supra), quoting thus “Having concluded in issues 1 and 2 above, that the Plaintiffs right to his personal liberty has been abused, the Plaintiff is entitled to some damages for the wrong that he has suffered. The amount of damages, however, is dependent on the facts of this application and the relevant rules governing the award of damages”. Therefore, counsel concluded that the amount of damages to be awarded a successful Plaintiff is within the discretion of the Court and does not follow any arithmetic formula.
+Consideration by the Court
+11. An application for review of a judgment or decision of this Court is governed principally by Article 25 of the Protocol on the Court of Justice (A/P.1/7/9l) and Article 92 of the Rules of the Court. The relevant portions thereof read thus:
+Article 25 of the Protocol
+1. An application for revision of a decision may be made only when it is based upon the discovery of some fact of such a nature as to be a decisive factor, which fact was, when the decision was given, unknown to the Court and also to the party claiming revision, provided always that such ignorance was not due to negligence.
+4. No application for revision may be made after jive (5) years from the date of decision.
+Article 92 of the Rules of Court:
+An Application for revision of a judgment shall be made within three months of the date on which the facts on which the Application is based came to the Applicant’s knowledge.
+12. A critical reading of the provisions quoted above indicates that there are three conditions precedent to a successful application for review of a judgment/decision of this Court. The three conditions are as follows:
+a. An Application for a review must be made within five years of the delivery of the judgment/decision which is sought to be reviewed.
+
+b. The party applying for a review must file his application within three months of his discovering the fact/facts upon which his application is based.
+c. An Application for a review must be premised on the discovery of facts that are of a decisive nature, which facts were unknown to the Court or the party claiming revision provided that such ignorance was not due to negligence.
+13. Thus, for an Application for review to succeed in this Court, the party making the application should satisfy all these three conditions precedent. The Application for revision is based on the ground that there was a miscarriage of justice when the Court failed to properly appraise the evidence on record and awarded the sum of Two Hundred Thousand United States Dollars ($200,000.00) to the Plaintiff/ Respondent which is excessive, having regard to the evidence before the Court. Learned counsel to the Plaintiff/ Respondent submitted that this is not a new fact within the contemplation of Article 25 of Protocol A/P.1/7/91 which would warrant a review of the judgment in question.
+14. The first condition to be met in order to succeed with a review application is that the review application must have been filed within five years of the date on which the judgment that is being sought to be reviewed was delivered. From the record, the judgment in question was delivered on the 16th day of December, 2010 whilst the Application for review was filed on the 31st March, 2011. This is clearly within the five years within which a party is permitted to bring an application for a review of a judgment or decision of this Court.
+15. The second condition that has to be satisfied in order to secure a review of a judgment or decision of this Court is that the party applying for a review must file his application within three months of his discovering the fact/ facts upon which his application is based. Learned counsel to the Plaintiff/ Respondent submitted that the application for review ought to be rejected on this ground because it was filed more than three months after the judgment was delivered, the judgment itself being the ground upon which the review is sought. As noted previously, the judgment was delivered on the 16th December, 2010 whilst the application for review was filed on the 31st March, 2011. Thus, the review was filed over three months after the judgment was delivered as three months from the date of judgment expired on the 1st of March, 2011. However, on the 22nd June 2011 the Defendant/ Applicant made an application for extension of time within which to file their application for a review in order to regularize it, but it was opposed by
+
+learned counsel to the Plaintiff/Respondent. After the argument of the parties on the issue, the Court in a reasoned opinion overruled the objection and granted the Defendant/Applicant the extension of time sought. Thus, the application was deemed to have been filed within time. It therefore does not lie in the mouth of counsel to the Plaintiff/Respondent to say that the application was filed out of time. The issue was closed by the ruling of the Court and thus cannot be re-opened.
+16. The final condition precedent to a successful application for a review of a judgment or decision of this Court is that the application for a review must be premised on the discovery of some fact/s that is/are of a decisive nature, which fact/s was/were unknown to the Court or the party claiming revision provided that such ignorance was not due to negligence. The application for revision is based on the ground that there was a miscarriage of justice when the Court failed to properly appraise the evidence on record and awarded the sum of US $200,000 (Two Hundred Thousand United States Dollars) to the Plaintiff/Respondent which they consider excessive, having regard to the evidence before the Court. Learned counsel to the Plaintiff/ Respondent contends that this is not a new fact within the contemplation of Article 25 of the Protocol on the Court (A/P.1/7/91).
+17. A careful reading of Article 25 of Protocol A/P.1/7/91 reveals clearly that facts contemplated by the said Article are facts that were in existence at the time of the decision but were unknown to both the Court and the party claiming revision. It also reveals that the facts in question are facts that could have had a decisive influence on the judgment. Can a judgment of the Court be said to be a fact that could have had a decisive influence on that same judgment? The answer is obviously in the negative. Again, can one say a judgment of the Court is a fact that was in existence before that same judgment was delivered? The answer is certainly not in the affirmative,
+18. The Defendant/Applicant in claiming that the amount of damages awarded to the Plaintiff/Respondent is excessive having regard to the evidence before the Court is simply claiming that the judgment is erroneous. It is trite learning that if a judgment is erroneous, it is a ground for appeal but not a review as contemplated by Article 25 of Protocol A/P.1/7/91 and Article 92 of the Rules of this Court. Article 19(2) of Protocol A/P.1/7/91 makes it clear that judgments of this Court are final and binding, subject to the provisions of a review. The decisions of this Court are thus not subject to appeal. The Court will not welcome any attempt to use the limited review process as an appeal process, and thereby circumvent the fact that these decisions are final.
+
+19. Besides, even on the facts of this case, the Court in the judgment complained of carefully reviewed the evidence that led it to the award of damages. The cases of Chief Ebrimah Manneh (supra) and Hadijatou Mani Koraou (supra) that Counsel for the Defendant/Applicant cited for purposes of comparing awards made by this Court in human rights cases are of no relevance for three reasons: first, the facts in those two cases are not on all fours with the instant case; secondly, the awards in the three cases were based on the peculiar facts and circumstances of each case; thirdly, they were known to the Court and the parties at the time the judgment was delivered; the former was even considered in that decision.
+20. Decision For the foregoing reasons, the Court decides that this is not a proper case for revision as no fresh fact has been discovered since the judgment; moreover, the facts relied upon by the Applicant were known at the time of the judgment. The Court rejects the Application accordingly.
+21. Costs The Defendant/Applicant shall bear the costs of this application in accordance with Article 66 of the Rules of Court.
+DATED AT ABUJA THIS 7TH DAY OF FEBRUARY, 2012.
+Hon. Justice Hansine N. Donli - Presiding Hon. Justice Awa Nana Daboya - Member Hon. Justice Anthony A. Benin - Member Mr. Tony Anene-Maidoh - Chief Registrar
