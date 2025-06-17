@@ -1,0 +1,11 @@
+{
+  "path": "gambia/national/caselaw",
+  "name": "Gambia: case law",
+  "language": "en",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "Decided",
+  "corpus": "gm/national/caselaw",
+  "coverage": "148 decisions of the courts of The Gambia and of international courts in Gambian cases, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
